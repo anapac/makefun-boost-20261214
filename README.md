@@ -13,6 +13,7 @@ code, submitted as each post lands.
 ## Posts
 
 - https://x.com/leo_thoomaz/status/2132309801480921101
+- https://x.com/leo_thoomaz/status/2132324768938648038
 
 ## Running it
 
