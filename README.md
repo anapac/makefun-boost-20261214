@@ -14,6 +14,8 @@ code, submitted as each post lands.
 
 - https://x.com/leo_thoomaz/status/2132309801480921101
 - https://x.com/leo_thoomaz/status/2132324768938648038
+- https://x.com/leo_thoomaz/status/2132339406170451980
+- https://x.com/leo_thoomaz/status/2132354992350888202
 
 ## Running it
 
